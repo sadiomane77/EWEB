@@ -1,0 +1,129 @@
+/* Buttons im Stil der BPMN-Tasks */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--box);
+  border: var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--yellow);
+  color: var(--on-shape);
+}
+
+.button--primary {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.field {
+  display: grid;
+  gap: 0.375rem;
+  align-content: start;
+}
+
+.field > span,
+.field > label {
+  font-weight: 600;
+}
+
+input:not([type="radio"]),
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.5rem 0.875rem;
+  background: var(--box);
+  border: var(--line);
+  border-radius: var(--radius);
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+[aria-invalid="true"] {
+  outline: 2px solid var(--error);
+}
+
+.field__error {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.field__error:empty {
+  display: none;
+}
+
+.field__hint {
+  font-size: 0.9375rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+/* Kleine Formen für die Stations-Art (Legende und Zeitachse) */
+.mark {
+  display: inline-block;
+  flex: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 2px solid var(--on-shape);
+}
+
+.mark--work { background: var(--blue); border-radius: 3px; }
+.mark--education { background: var(--yellow); border-radius: 50%; }
+.mark--certificate { background: var(--coral); transform: rotate(45deg) scale(0.86); }
+
+:root[data-theme="dark"] .mark {
+  border-color: transparent;
+}
+
+.segmented {
+  display: flex;
+  border: var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.segmented button {
+  min-height: 2.5rem;
+  padding: 0.25rem 0.875rem;
+  background: none;
+  border: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.segmented button:focus-visible {
+  outline-offset: -5px;
+}
+
+.segmented button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.segmented button[aria-pressed="true"]:focus-visible {
+  outline-color: var(--bg);
+}

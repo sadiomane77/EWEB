@@ -1,0 +1,146 @@
+@font-face {
+  font-family: "Gabarito";
+  src: url("../fonts/gabarito.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Onest";
+  src: url("../fonts/onest.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Flache Farben ohne Verläufe; --band-* steuert die grossen Hintergrundflächen */
+:root {
+  color-scheme: light;
+
+  --yellow: #ffd140;
+  --blue: #93c9ff;
+  --coral: #ffa08e;
+  --on-shape: #1c1844;
+
+  --bg: #ffffff;
+  --box: #ffffff;
+  --ink: #1c1844;
+  --muted: #57537d;
+  --grid: #d9d7e8;
+  --error: #a3122a;
+  --band-yellow: var(--yellow);
+  --band-blue: var(--blue);
+  --band-coral: var(--coral);
+
+  --node-active: #1c1844;
+  --node-active-text: #ffffff;
+
+  --display: "Gabarito", system-ui, sans-serif;
+  --text: "Onest", system-ui, sans-serif;
+
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+  --space-l: clamp(2rem, 5vw, 3.5rem);
+  --space-xl: clamp(3.5rem, 9vw, 6.5rem);
+  --page: 72rem;
+  --gutter: clamp(1.125rem, 5vw, 3rem);
+  --line: 2px solid var(--ink);
+  --radius: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.75rem; /* zweizeiliger Header bis 44rem, danach einzeilig */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--display);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.625rem, 1.5rem + 4.6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+
+h2 {
+  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.75rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+  max-width: 60ch;
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 4px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (min-width: 44rem) {
+  html {
+    scroll-padding-top: 3.0625rem;
+  }
+}
