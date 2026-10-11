@@ -4,12 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Silvio Spahr – Workplace Engineer und AI Governance</title>
+  <meta name="description" content="Portfolio von Silvio Spahr: IT-Betrieb, Prozesse und AI Governance, Werdegang und Kontakt.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Silvio Spahr – Workplace Engineer und AI Governance">
+  <meta property="og:description" content="IT-Betrieb, Prozesse und AI Governance, Werdegang und Kontakt.">
+  <meta property="og:locale" content="de_CH">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141230" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/work.css">
+  <link rel="stylesheet" href="css/overview.css">
+  <link rel="stylesheet" href="css/career.css">
+  <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
   <header class="site-header">
     <div class="site-header__inner wrap">
       <a class="site-header__name" href="#top">Silvio Spahr</a>
@@ -19,15 +35,319 @@
         <a href="#werdegang">Werdegang</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dunkles Design einschalten">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M12 2 22 12 12 22 2 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M12 2 22 12 12 22z" fill="currentColor"/>
+        </svg>
+      </button>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="hero" id="top">
+    <section class="hero" id="top" data-player>
       <div class="hero__text wrap">
         <h1>Ich halte die IT am Laufen und prüfe, was KI darf.</h1>
         <div class="hero__intro">
           <p>Ich bin Silvio Spahr, Workplace Engineer bei Senevita in Bern. Daneben bin ich Systemadministrator bei Hogrefe und studiere Digital Business &amp; AI an der Berner Fachhochschule.</p>
+          <p class="hero__actions">
+            <a class="button button--primary" href="#arbeiten">Arbeiten ansehen</a>
+            <a class="button" href="#kontakt">Nachricht schreiben</a>
+          </p>
+        </div>
+      </div>
+      <div class="hero__stage" data-player-stage role="img" aria-label="Ablaufplan mit drei Bahnen, durch den ein Punkt von Schritt zu Schritt wandert"></div>
+      <div class="player wrap" role="group" aria-label="Ablaufplan steuern">
+        <label class="player__select">
+          <span>Ablauf</span>
+          <select data-player-process>
+            <option value="offboarding">IT-Offboarding</option>
+            <option value="support">Störung im Support</option>
+            <option value="ai">KI-Einsatz prüfen</option>
+          </select>
+        </label>
+        <button class="button" type="button" data-player-toggle>Start</button>
+        <button class="button" type="button" data-player-restart>Von vorn</button>
+        <p class="player__stats">
+          <span><b data-player-tasks>0</b> Schritte</span>
+          <span><b data-player-decisions>0</b> Entscheide</span>
+        </p>
+        <p class="player__note">Vereinfachte Beispiele in der Notation BPMN. Bei den Rauten entscheidet der Zufall.</p>
+      </div>
+    </section>
+
+    <section class="section" id="arbeiten" aria-labelledby="arbeiten-titel">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="arbeiten-titel">Arbeiten</h2>
+          <p>Sechs Themen, an denen ich in den letzten Jahren gearbeitet habe, vom Testfall bis zur Einordnung von KI.</p>
+        </header>
+        <div class="works">
+          <article class="work work--wide">
+            <div class="work__image work__image--yellow"><img src="img/arbeiten/offboarding.svg" alt="" width="480" height="300"></div>
+            <h3>IT-Offboarding als Prozess</h3>
+            <p>Wenn jemand die Firma verlässt, müssen Konten, Rechte und Geräte sauber zurück. Ich habe den Ablauf modelliert, vereinheitlicht und digitalisiert.</p>
+            <ul class="tags" aria-label="Werkzeuge"><li>BPMN 2.0</li><li>Camunda Modeler</li></ul>
+          </article>
+          <article class="work">
+            <div class="work__image work__image--blue"><img src="img/arbeiten/workplace.svg" alt="" width="480" height="300"></div>
+            <h3>Arbeitsplätze in Microsoft 365</h3>
+            <p>Bei Hogrefe in Bern arbeiten rund 60 Leute. Ich verwalte Geräte, Identitäten und Zugriffe und setze Verbesserungen in der Microsoft-Cloud um.</p>
+            <ul class="tags" aria-label="Werkzeuge"><li>Intune</li><li>Entra ID</li><li>Exchange Online</li><li>Defender</li></ul>
+          </article>
+          <article class="work">
+            <div class="work__image work__image--coral"><img src="img/arbeiten/automatisieren.svg" alt="" width="480" height="300"></div>
+            <h3>Wiederkehrendes automatisieren</h3>
+            <p>Abläufe in der IT, die sich ständig wiederholen, automatisiere ich mit PowerShell und Power BI.</p>
+            <ul class="tags" aria-label="Werkzeuge"><li>PowerShell</li><li>Power BI</li></ul>
+          </article>
+          <article class="work work--wide">
+            <div class="work__image work__image--yellow"><img src="img/arbeiten/notfall.svg" alt="" width="480" height="300"></div>
+            <h3>Konzept für den Notfall</h3>
+            <p>Was läuft weiter, wenn ein System ausfällt, und wer macht was? Das Notfallkonzept lehnt sich an ISO 27001 an, die Norm für Informationssicherheit.</p>
+            <ul class="tags" aria-label="Grundlagen"><li>Business Continuity Management</li><li>ISO 27001</li></ul>
+          </article>
+          <article class="work work--wide">
+            <div class="work__image work__image--blue"><img src="img/arbeiten/ki-ebenen.svg" alt="" width="480" height="300"></div>
+            <h3>KI-Systeme einordnen</h3>
+            <p>Ich analysiere in drei Ebenen: Welche Prinzipien gelten, was schreibt das Gesetz vor und wie setzt man es im Betrieb um? Seit Mai 2026 bin ich zertifizierter AI Governance Specialist.</p>
+            <ul class="tags" aria-label="Grundlagen"><li>EU AI Act</li><li>ISO 42001</li><li>NIST AI RMF</li><li>OECD AI Principles</li></ul>
+          </article>
+          <article class="work">
+            <div class="work__image work__image--coral"><img src="img/arbeiten/tests.svg" alt="" width="480" height="300"></div>
+            <h3>Software testen beim Bund</h3>
+            <p>Beim Staatssekretariat für Migration habe ich Testfälle entworfen, automatisierte Testsets ausgeführt und Fehler dokumentiert.</p>
+            <ul class="tags" aria-label="Werkzeuge"><li>Jira</li><li>Confluence</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band band--coral" aria-labelledby="geschrieben-titel">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="geschrieben-titel">Geschrieben</h2>
+          <p>Auf LinkedIn schreibe ich auf Englisch darüber, wie Firmen mit KI umgehen sollten. Hier steht jeweils der Kern auf Deutsch.</p>
+        </header>
+        <ul class="posts">
+          <li>
+            <p class="posts__date">19. April 2026</p>
+            <div>
+              <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7451576380850552832/">Wenn KI die KI prüft</a></h3>
+              <p>Nach einer Woche mit Red Teaming glaube ich nicht mehr, dass Technik allein reicht. Für Fairness, Moral und Verantwortung gibt es keine einheitliche Definition.</p>
+            </div>
+          </li>
+          <li>
+            <p class="posts__date">12. April 2026</p>
+            <div>
+              <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7449039402309390336/">Vertrauen und ISO 42001</a></h3>
+              <p>Ohne Vertrauen braucht jedes Geschäft mehr Verträge und mehr Kontrolle. Wer offen zeigt, wie die eigene KI arbeitet, ist im Vorteil.</p>
+            </div>
+          </li>
+          <li>
+            <p class="posts__date">6. April 2026</p>
+            <div>
+              <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7446871372426825728/">AI Governance in drei Ebenen</a></h3>
+              <p>Prinzipien sagen, was gute KI ist. Der EU AI Act macht daraus Pflichten. Rahmenwerke wie das von NIST helfen bei der Umsetzung.</p>
+            </div>
+          </li>
+          <li>
+            <p class="posts__date">29. März 2026</p>
+            <div>
+              <h3><a href="https://www.linkedin.com/pulse/why-annex-iii-matters-companies-using-ai-silvio-spahr-o34he/">Warum Anhang III wichtig ist</a></h3>
+              <p>Anhang III des EU AI Act zählt auf, welche Einsatzgebiete als hohes Risiko gelten. Darum kläre ich zuerst: Ist es ein KI-System, welche Rolle hat die Firma, ist das Risiko hoch, und was folgt daraus?</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="ueberblick" aria-labelledby="ueberblick-titel" data-overview>
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="ueberblick-titel">Zehn Jahre im Überblick</h2>
+          <p>Arbeit, Ausbildung und Zertifikate seit 2016. Wähl eine Kenntnis aus, dann siehst du, woher ich sie habe.</p>
+        </header>
+
+        <form class="filters" data-filters>
+          <fieldset class="chips">
+            <legend>Art</legend>
+            <label><input type="radio" name="kind" value="" checked><span>Alle</span></label>
+            <label><input type="radio" name="kind" value="work"><span><i class="mark mark--work"></i>Arbeit</span></label>
+            <label><input type="radio" name="kind" value="education"><span><i class="mark mark--education"></i>Ausbildung</span></label>
+            <label><input type="radio" name="kind" value="certificate"><span><i class="mark mark--certificate"></i>Zertifikate</span></label>
+          </fieldset>
+          <label class="field">
+            <span>Suche</span>
+            <input type="search" name="query" placeholder="z. B. Intune" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Sortierung</span>
+            <select name="sort">
+              <option value="newest">Neueste zuerst</option>
+              <option value="oldest">Älteste zuerst</option>
+              <option value="longest">Längste zuerst</option>
+            </select>
+          </label>
+        </form>
+
+        <div class="overview">
+          <section class="skills" aria-labelledby="kenntnisse-titel">
+            <header class="skills__header">
+              <h3 id="kenntnisse-titel">Kenntnisse</h3>
+              <div class="segmented" role="group" aria-label="Messgrösse">
+                <button type="button" data-metric="months" aria-pressed="true">Dauer</button>
+                <button type="button" data-metric="count" aria-pressed="false">Anzahl</button>
+              </div>
+            </header>
+            <ul class="skills__list" data-skills></ul>
+            <p class="skills__note">Die Dauer zählt die Monate in Stellen, in denen ich damit gearbeitet habe. Überschneidungen zählen einmal.</p>
+          </section>
+          <section class="stations" aria-labelledby="stationen-titel">
+            <header class="stations__header">
+              <h3 id="stationen-titel">Stationen</h3>
+              <p data-count role="status">Daten werden geladen …</p>
+            </header>
+            <div class="gantt" data-gantt></div>
+          </section>
+        </div>
+        <noscript><p>Für die Übersicht braucht es JavaScript. Alle Stellen und Zertifikate stehen auch im Werdegang.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section band band--yellow" id="werdegang" aria-labelledby="werdegang-titel">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="werdegang-titel">Werdegang</h2>
+          <p>Angefangen habe ich im Verkauf. In die IT kam ich 2022, über das Testen beim Bund und den Service Desk der SBB.</p>
+        </header>
+        <ol class="flow">
+          <li class="is-current">
+            <p class="flow__time">seit August 2026</p>
+            <div class="flow__box">
+              <h3>Workplace Engineer</h3>
+              <p class="flow__place">Senevita AG, Bern</p>
+              <p>Schwerpunkte sind Identitäten und Zugriffe, Projekte, Compliance und Regeln für den Einsatz von KI.</p>
+            </div>
+          </li>
+          <li class="is-current">
+            <p class="flow__time">seit April 2026</p>
+            <div class="flow__box">
+              <h3>IT-Systemadministrator</h3>
+              <p class="flow__place">Hogrefe AG, Bern, Teilzeit</p>
+              <p>Betriebssysteme, Netzwerk, Monitoring und Sicherheit der Geräte mit Windows und macOS.</p>
+            </div>
+          </li>
+          <li class="is-current">
+            <p class="flow__time">seit September 2024</p>
+            <div class="flow__box">
+              <h3>BSc Digital Business &amp; AI</h3>
+              <p class="flow__place">Berner Fachhochschule, Bern</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">März 2024 bis August 2026</p>
+            <div class="flow__box">
+              <h3>IT-Koordinator</h3>
+              <p class="flow__place">Hogrefe AG, Bern, Teilzeit</p>
+              <p>Ansprechperson für die ganze IT am Standort Bern mit rund 60 Mitarbeitenden: Support, Arbeitsplätze, Zugriffe und die Modernisierung von Microsoft 365.</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">November 2022 bis März 2024</p>
+            <div class="flow__box">
+              <h3>User Service Engineer</h3>
+              <p class="flow__place">SBB, Bern, Teilzeit</p>
+              <p>Störungen auf Deutsch, Englisch und Französisch aufgenommen, priorisiert und einfache gleich behoben. Dazu Fachperson für SAP-Stammdaten.</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">August 2022 bis September 2024</p>
+            <div class="flow__box">
+              <h3>Junior Applikationstester</h3>
+              <p class="flow__place">Staatssekretariat für Migration, Bern, Teilzeit</p>
+              <p>Testsets gepflegt und ausgeführt, auch automatisierte. Fehler in Jira erfasst und in Confluence dokumentiert.</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">2021 bis 2022</p>
+            <div class="flow__box">
+              <h3>Detailhandelsfachmann</h3>
+              <p class="flow__place">Interdiscount, Gstaad</p>
+              <p>Kundschaft in mehreren Sprachen zu Elektronik beraten.</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">2019 bis 2020</p>
+            <div class="flow__box">
+              <h3>Berufsmaturität</h3>
+              <p class="flow__place">Wirtschaftsschule Thun</p>
+            </div>
+          </li>
+          <li>
+            <p class="flow__time">2016 bis 2019</p>
+            <div class="flow__box">
+              <h3>Lehre als Detailhandelsfachmann EFZ</h3>
+              <p class="flow__place">Interdiscount</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="extras">
+          <section>
+            <h3>Zertifikate</h3>
+            <ul class="certificates">
+              <li>Certified AI Governance Specialist <span>Swiss Cyber Institute, 2026</span></li>
+              <li>Requirements Engineering, Foundation Level <span>SAQ, 2026</span></li>
+              <li>Microsoft Intune <span>LinkedIn Learning, 2024</span></li>
+              <li>Professional Scrum Master I <span>Scrum.org, 2023</span></li>
+              <li>ITIL 4 <span>PeopleCert, 2023</span></li>
+              <li>SAP MDG BP <span>SBB, 2023</span></li>
+            </ul>
+          </section>
+          <section>
+            <h3>Sprachen</h3>
+            <ul class="certificates">
+              <li>Deutsch</li>
+              <li>Englisch <span>Cambridge First B2, 2020</span></li>
+              <li>Französisch <span>im Support bei der SBB</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band band--blue" id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="wrap contact-layout">
+        <img class="portrait" src="img/silvio-spahr.webp" alt="Silvio Spahr lächelt in die Kamera, weisses Hemd" width="492" height="492" loading="lazy" decoding="async">
+        <div class="contact-main">
+          <header class="section__header">
+            <h2 id="kontakt-titel">Kontakt</h2>
+            <p>Das Formular öffnet dein Mailprogramm mit der fertigen Nachricht, gespeichert wird nichts. Du kannst auch direkt an <a href="mailto:spahrsilvio@gmail.com" data-contact-address>spahrsilvio@gmail.com</a> schreiben oder mich auf <a href="https://www.linkedin.com/in/silvio-spahr/">LinkedIn</a> finden.</p>
+          </header>
+          <!-- method="dialog", damit ohne JS keine Formulardaten als Query-Parameter in der URL landen -->
+          <form class="contact" data-contact method="dialog" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-fehler">
+              <p class="field__error" id="name-fehler"></p>
+            </div>
+            <div class="field">
+              <label for="email">E-Mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-fehler">
+              <p class="field__error" id="email-fehler"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="message">Nachricht</label>
+              <textarea id="message" name="message" rows="6" maxlength="1500" required aria-describedby="message-fehler message-zaehler"></textarea>
+              <p class="field__error" id="message-fehler"></p>
+              <p class="field__hint" id="message-zaehler" data-counter>0 von 1500 Zeichen</p>
+            </div>
+            <div class="contact__submit">
+              <button class="button button--primary" type="submit">Im Mailprogramm öffnen</button>
+              <p data-contact-status role="status"></p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
