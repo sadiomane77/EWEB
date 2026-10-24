@@ -1,0 +1,175 @@
+[
+  {
+    "name": "Workplace Engineer",
+    "place": "Senevita",
+    "kind": "work",
+    "begin": "2026-08",
+    "end": null,
+    "skills": [
+      "Identitäten und Zugriffe",
+      "AI Governance",
+      "Projektmanagement",
+      "Risiko und Compliance"
+    ]
+  },
+  {
+    "name": "IT-Systemadministrator",
+    "place": "Hogrefe",
+    "kind": "work",
+    "begin": "2026-04",
+    "end": null,
+    "skills": [
+      "Windows und macOS",
+      "Netzwerk",
+      "Identitäten und Zugriffe",
+      "Microsoft 365",
+      "Gerätesicherheit",
+      "Monitoring",
+      "Power Platform"
+    ]
+  },
+  {
+    "name": "IT-Koordinator",
+    "place": "Hogrefe",
+    "kind": "work",
+    "begin": "2024-03",
+    "end": "2026-08",
+    "skills": [
+      "Microsoft Intune",
+      "Identitäten und Zugriffe",
+      "Microsoft 365",
+      "Gerätesicherheit",
+      "Zero Trust",
+      "Support",
+      "Einkauf von Soft- und Hardware"
+    ]
+  },
+  {
+    "name": "User Service Engineer",
+    "place": "SBB",
+    "kind": "work",
+    "begin": "2022-11",
+    "end": "2024-03",
+    "skills": [
+      "Support",
+      "Identitäten und Zugriffe",
+      "Incident Management",
+      "Jira",
+      "ServiceNow",
+      "Microsoft 365",
+      "Wissensmanagement",
+      "SAP",
+      "Scrum"
+    ]
+  },
+  {
+    "name": "Junior Applikationstester",
+    "place": "Staatssekretariat für Migration",
+    "kind": "work",
+    "begin": "2022-08",
+    "end": "2024-09",
+    "skills": [
+      "Softwaretests",
+      "Jira",
+      "Confluence"
+    ]
+  },
+  {
+    "name": "Detailhandelsfachmann",
+    "place": "Interdiscount",
+    "kind": "work",
+    "begin": "2021",
+    "end": "2022",
+    "skills": [
+      "Beratung und Verkauf"
+    ]
+  },
+  {
+    "name": "BSc Digital Business & AI",
+    "place": "Berner Fachhochschule",
+    "kind": "education",
+    "begin": "2024-09",
+    "end": "2028-08",
+    "skills": []
+  },
+  {
+    "name": "Berufsmaturität",
+    "place": "Wirtschaftsschule Thun",
+    "kind": "education",
+    "begin": "2019-07",
+    "end": "2020-06",
+    "skills": []
+  },
+  {
+    "name": "Lehre Detailhandelsfachmann EFZ",
+    "place": "Interdiscount",
+    "kind": "education",
+    "begin": "2016-07",
+    "end": "2019-06",
+    "skills": [
+      "Beratung und Verkauf"
+    ]
+  },
+  {
+    "name": "Certified AI Governance Specialist",
+    "place": "Swiss Cyber Institute",
+    "kind": "certificate",
+    "begin": "2026-05",
+    "skills": [
+      "AI Governance",
+      "Risiko und Compliance"
+    ]
+  },
+  {
+    "name": "Microsoft Intune",
+    "place": "LinkedIn Learning",
+    "kind": "certificate",
+    "begin": "2024-01",
+    "skills": [
+      "Microsoft Intune"
+    ]
+  },
+  {
+    "name": "Professional Scrum Master I",
+    "place": "Scrum.org",
+    "kind": "certificate",
+    "begin": "2023-12",
+    "skills": [
+      "Scrum"
+    ]
+  },
+  {
+    "name": "ITIL 4",
+    "place": "PeopleCert",
+    "kind": "certificate",
+    "begin": "2023-12",
+    "skills": [
+      "Incident Management"
+    ]
+  },
+  {
+    "name": "SAP MDG BP",
+    "place": "SBB",
+    "kind": "certificate",
+    "begin": "2023-06",
+    "skills": [
+      "SAP"
+    ]
+  },
+  {
+    "name": "Cambridge English First B2",
+    "place": "Cambridge",
+    "kind": "certificate",
+    "begin": "2020-01",
+    "skills": [
+      "Englisch"
+    ]
+  },
+  {
+    "name": "Erweiterte Allgemeinbildung",
+    "place": "Wirtschaftsschule Thun",
+    "kind": "certificate",
+    "begin": "2017-01",
+    "skills": []
+  }
+]
