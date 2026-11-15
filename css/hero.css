@@ -1,0 +1,171 @@
+.hero__text {
+  display: grid;
+  gap: var(--space-m);
+  padding-block: var(--space-l);
+}
+
+.hero__intro {
+  display: grid;
+  gap: var(--space-m);
+  align-content: end;
+  font-size: 1.125rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  font-size: 1.0625rem;
+}
+
+.hero__stage {
+  min-height: 40rem;
+  border-block: var(--line);
+  overflow: hidden;
+}
+
+.hero__stage svg {
+  max-width: none;
+}
+
+.player {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-s);
+  align-items: center;
+  padding-block: 1rem;
+}
+
+.player__select {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+}
+
+.player__select select {
+  flex: 1;
+}
+
+.player__stats {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.player__note {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+/* Diagramm (SVG aus js/process-view.js) */
+
+.lane--0 { --area: var(--band-yellow); --shape: var(--yellow); }
+.lane--1 { --area: var(--band-blue); --shape: var(--blue); }
+.lane--2 { --area: var(--band-coral); --shape: var(--coral); }
+
+.lane__area {
+  fill: var(--area);
+}
+
+.lane__line {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+
+.lane__label {
+  fill: var(--ink);
+  font-family: var(--display);
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.edge {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.edge.is-visited {
+  stroke-width: 5;
+}
+
+.arrow {
+  fill: var(--ink);
+}
+
+.edge__label {
+  fill: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.node__shape {
+  fill: transparent;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: fill 0.15s;
+}
+
+.node--end .node__shape {
+  stroke-width: 5;
+}
+
+.node__label {
+  fill: var(--ink);
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.node.is-visited .node__shape { fill: var(--box); }
+
+:root[data-theme="dark"] .lane__label { fill: var(--shape); }
+:root[data-theme="dark"] .lane__line { stroke: var(--bg); }
+:root[data-theme="dark"] .node__shape { stroke: var(--shape); }
+:root[data-theme="dark"] .node.is-visited .node__shape { fill: var(--shape); }
+:root[data-theme="dark"] .node.is-visited .node__label { fill: var(--on-shape); }
+
+.node.is-active .node__shape { fill: var(--node-active); }
+.node.is-active .node__label { fill: var(--node-active-text); }
+
+.token {
+  fill: var(--ink);
+  stroke: var(--bg);
+  stroke-width: 3;
+}
+
+@media (min-width: 60rem) {
+  .hero__text {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 2.5rem;
+    padding-block: 2.25rem 2.5rem;
+  }
+
+  .hero__stage {
+    min-height: 20rem;
+  }
+
+  .player {
+    grid-template-columns: auto auto auto auto;
+    justify-content: start;
+    gap: 0.5rem var(--space-s);
+  }
+
+  .player__select,
+  .player__stats {
+    grid-column: auto;
+  }
+
+  .player__select select {
+    width: 15rem;
+  }
+
+  .player__stats {
+    margin-left: 1rem;
+  }
+}
