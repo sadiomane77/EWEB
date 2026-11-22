@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { route } from '../../js/process-view.js';
 import { edgesOf, processes, walk } from '../../js/processes.js';
 
 const ids = (process, decide) => [...walk(process, decide)].map((step) => step.id);
@@ -38,4 +39,11 @@ test('ungelöste Störung springt zurück zum 1st Level', () => {
 
 test('Nicht-KI-System überspringt die Governance-Prüfung', () => {
   assert.deepEqual(ids(processes.ai, () => 'nein'), ['start', 'describe', 'isAi', 'setUp', 'end']);
+});
+
+test('Verbindungen knicken höchstens einmal ab und enden am Rand der Form', () => {
+  const half = [10, 5];
+  assert.deepEqual(route([0, 0], [100, 50], half, half, 'late', true), [[10, 0], [100, 0], [100, 45]]);
+  assert.deepEqual(route([0, 0], [100, 50], half, half, 'early', true), [[0, 5], [0, 50], [90, 50]]);
+  assert.deepEqual(route([0, 0], [100, 0], half, half, undefined, true), [[10, 0], [90, 0]]);
 });
