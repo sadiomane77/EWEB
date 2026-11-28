@@ -1,0 +1,55 @@
+.contact-layout {
+  display: grid;
+  gap: var(--space-l);
+  align-items: start;
+}
+
+/* Dicker Ring wie beim Endereignis in BPMN */
+.portrait {
+  width: 100%;
+  max-width: 14rem;
+  height: auto;
+  background: #e9eefc;
+  border: 8px solid var(--ink);
+  border-radius: 50%;
+}
+
+.contact {
+  display: grid;
+  gap: 1.25rem 1.5rem;
+}
+
+.contact .field__error {
+  justify-self: start;
+  padding-inline: 0.375rem;
+  background: var(--box);
+}
+
+.contact__submit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+@media (min-width: 44rem) {
+  .contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .field--wide,
+  .contact__submit {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 60rem) {
+  .contact-layout {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 3.5rem;
+  }
+
+  .portrait {
+    max-width: 22rem;
+  }
+}
