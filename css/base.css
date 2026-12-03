@@ -47,6 +47,23 @@
   --radius: 10px;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #141230;
+  --box: #141230;
+  --ink: #f1efff;
+  --muted: #b5b0d8;
+  --grid: #35315f;
+  --error: #ffb3a6;
+  --band-yellow: #221e4b;
+  --band-blue: #2b2660;
+  --band-coral: #1c1840;
+
+  --node-active: #f1efff;
+  --node-active-text: #1c1844;
+}
+
 *,
 *::before,
 *::after {
@@ -142,5 +159,17 @@ textarea {
 @media (min-width: 44rem) {
   html {
     scroll-padding-top: 3.0625rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
   }
 }
