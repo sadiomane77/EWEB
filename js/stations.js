@@ -6,6 +6,11 @@ export function toMonth(date, isEnd = false) {
   return year * 12 + 6; // Jahresmitte als Fallback
 }
 
+// Umkehrung von toMonth(): erster Tag des Monats
+export function monthToDate(month) {
+  return new Date(Math.floor(month / 12), month % 12, 1);
+}
+
 export function monthOf(date) {
   return date.getFullYear() * 12 + date.getMonth() + 1;
 }

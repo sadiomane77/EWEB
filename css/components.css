@@ -81,7 +81,7 @@ textarea {
   font-weight: 600;
 }
 
-/* Kleine Formen für die Stations-Art (Legende und Zeitachse) */
+/* Kleine Formen für die Stations-Art (Legende der Filter) */
 .mark {
   display: inline-block;
   flex: none;

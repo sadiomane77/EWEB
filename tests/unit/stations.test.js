@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { formatMonths, formatPeriod } from '../../js/format.js';
-import { coveredMonths, filterStations, skillTotals, toMonth, withPeriod } from '../../js/stations.js';
+import { coveredMonths, filterStations, monthToDate, skillTotals, toMonth, withPeriod } from '../../js/stations.js';
 
 const NOW = toMonth('2026-12', true);
 const raw = JSON.parse(await readFile(new URL('../../data/stations.json', import.meta.url)));
@@ -16,6 +16,11 @@ test('Zeitraum zählt Endmonat inklusiv mit', () => {
 test('reine Jahresangaben rechnen jeweils ab Jahresmitte', () => {
   const { from, until } = withPeriod({ kind: 'work', begin: '2021', end: '2022' }, NOW);
   assert.equal(until - from, 12);
+});
+
+test('Monatszahl lässt sich für die Zeitachse in ein Datum zurückrechnen', () => {
+  assert.deepEqual(monthToDate(toMonth('2024-03')), new Date(2024, 2, 1));
+  assert.deepEqual(monthToDate(toMonth('2026-12', true)), new Date(2027, 0, 1));
 });
 
 test('geplantes Ende wird markiert, zählt aber noch nicht in die Dauer', () => {
