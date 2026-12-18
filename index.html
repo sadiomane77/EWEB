@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data:; object-src 'none'; base-uri 'self'">
   <title>Silvio Spahr – Workplace Engineer und AI Governance</title>
   <meta name="description" content="Portfolio von Silvio Spahr: IT-Betrieb, Prozesse und AI Governance, Werdegang und Kontakt.">
   <link rel="canonical" href="https://sadiomane77.github.io/EWEB/">
@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="css/work.css">
   <link rel="stylesheet" href="css/overview.css">
   <link rel="stylesheet" href="css/career.css">
+  <link rel="stylesheet" href="css/project.css">
   <link rel="stylesheet" href="css/contact.css">
   <script src="js/theme.js"></script>
   <script src="vendor/chart.umd.min.js" defer></script>
@@ -324,6 +325,32 @@
             </ul>
           </section>
         </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projekt-titel" data-project>
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="projekt-titel">Diese Seite als Projekt</h2>
+          <p>Gebaut mit HTML, CSS und JavaScript, ohne Framework. Die Angaben hier kommen direkt von GitHub, der <a href="https://github.com/sadiomane77/EWEB">Code ist öffentlich</a>.</p>
+          <p data-project-status role="status">Daten werden geladen …</p>
+        </header>
+        <div class="project" data-project-content hidden>
+          <section aria-labelledby="sprachen-titel">
+            <h3 id="sprachen-titel">Sprachen im Code</h3>
+            <ul class="languages" data-languages></ul>
+          </section>
+          <section aria-labelledby="commits-titel">
+            <h3 id="commits-titel">Verlauf</h3>
+            <div class="pager" role="group" aria-label="Im Verlauf blättern" data-pager>
+              <button class="button" type="button" data-newer>Neuere</button>
+              <button class="button" type="button" data-older>Ältere</button>
+              <span class="pager__page" aria-live="polite" data-page></span>
+            </div>
+            <ol class="commits" data-commits></ol>
+          </section>
+        </div>
+        <noscript><p>Für die Daten von GitHub braucht es JavaScript.</p></noscript>
       </div>
     </section>
 
