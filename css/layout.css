@@ -59,6 +59,18 @@
   text-decoration: none;
 }
 
+/* Schmale Geräte: engere Links, damit die Navigation auf eine Zeile passt */
+@media (max-width: 22.5rem) {
+  .site-nav {
+    margin-inline: -0.25rem;
+  }
+
+  .site-nav a {
+    padding-inline: 0.25rem;
+    font-size: 0.875rem;
+  }
+}
+
 .site-nav a:hover,
 .site-nav a[aria-current="true"] {
   background: var(--yellow);
