@@ -80,6 +80,8 @@ export function createProcessView(stage) {
 
   function show(next) {
     state = next;
+    if (!token) return; // noch nicht gezeichnet, draw() ruft show() später selbst auf
+
     for (const [id, node] of Object.entries(nodes)) {
       const isActive = id === state.active;
       node.classList.toggle('is-active', isActive);
