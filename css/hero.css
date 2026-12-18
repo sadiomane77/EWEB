@@ -146,10 +146,6 @@
     padding-block: 2.25rem 2.5rem;
   }
 
-  .hero__stage {
-    min-height: 20rem;
-  }
-
   .player {
     grid-template-columns: auto auto auto auto;
     justify-content: start;
@@ -167,5 +163,12 @@
 
   .player__stats {
     margin-left: 1rem;
+  }
+}
+
+/* Ab hier zeichnet js/process-view.js das Diagramm horizontal und damit niedriger */
+@media (min-width: 68.75rem) {
+  .hero__stage {
+    min-height: 20rem;
   }
 }
