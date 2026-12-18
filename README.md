@@ -22,7 +22,7 @@ Die Formen sind an BPMN angelehnt (Kreis, Kasten, Raute und Bahnen) – bewusst 
 | `css/` | `base.css` (Farben, Typografie), `layout.css`, `components.css` und eine Datei pro Sektion |
 | `data/stations.json` | Stellen, Ausbildungen und Zertifikate für den Überblick |
 | `js/processes.js` | Beispielabläufe und Durchlauf-Generator |
-| `js/process-view.js` | SVG-Renderer für den Ablaufplan (horizontal ab 900 px, sonst vertikal) |
+| `js/process-view.js` | SVG-Renderer für den Ablaufplan (horizontal ab 1100 px, sonst vertikal) |
 | `js/player.js` | Steuerung für die Ablauf-Animation |
 | `js/stations.js`, `js/overview.js` | Filter und Berechnung der Dauer pro Kenntnis |
 | `js/skills-chart.js` | Balken der Kenntnisse mit Chart.js |
@@ -74,6 +74,6 @@ Für dieses Projekt habe ich Claude von Anthropic als Hilfsmittel eingesetzt. Co
 - SVG-Renderer und Animation für die Ablaufdiagramme
 - Dark Mode, Scroll-Navigation und 404-Seite
 - Abschnitt «Diese Seite als Projekt» mit der GitHub API und den Tests dazu
-- Korrekturen vor der Abgabe: schmale Navigation, Pfade der 404-Seite, Hinweis bei den Zertifikaten, Veröffentlichung auf GitHub Pages und README
+- Korrekturen vor der Abgabe: schmale Navigation, Pfade der 404-Seite, Hinweis bei den Zertifikaten, Abstände im Ablaufplan, Veröffentlichung auf GitHub Pages und README
 
 Auch die Prüfung vor der Abgabe anhand der Bewertungskriterien habe ich mit Claude gemacht.
