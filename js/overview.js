@@ -75,8 +75,17 @@ export async function initOverview(root) {
       return el('li', {}, button);
     });
 
+    if (!items.length) items.push(el('li', { class: 'skills__empty' }, emptyText(matches)));
     skillsList.replaceChildren(...items);
     updateSkillsChart(rows, activeSkill);
+  }
+
+  // Zertifikate haben keine Dauer, ihre Kenntnisse erscheinen nur unter «Anzahl».
+  function emptyText(matches) {
+    const hasSkills = skillTotals(matches, 'count').length > 0;
+    return hasSkills
+      ? 'Zertifikate haben keine Dauer. Unter «Anzahl» siehst du die Kenntnisse dazu.'
+      : 'Dazu gibt es keine Kenntnisse.';
   }
 
   // Fokus nach dem Neuzeichnen auf der angeklickten Kenntnis behalten
