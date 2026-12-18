@@ -1,5 +1,7 @@
 # Portfolio Silvio Spahr
 
+Live: <https://sadiomane77.github.io/EWEB/>
+
 Statische Seite mit HTML, CSS und JavaScript-Modulen, ohne Build-Schritt. Chart.js und D3 liegen lokal im Repo.
 
 ```shell
@@ -16,6 +18,8 @@ Die Formen sind an BPMN angelehnt (Kreis, Kasten, Raute und Bahnen) – bewusst 
 | Pfad | Inhalt |
 |---|---|
 | `index.html` | Struktur und Inhalte |
+| `404.html` | Fehlerseite, `<base>` zeigt auf den Projektpfad `/EWEB/` |
+| `css/` | `base.css` (Farben, Typografie), `layout.css`, `components.css` und eine Datei pro Sektion |
 | `data/stations.json` | Stellen, Ausbildungen und Zertifikate für den Überblick |
 | `js/processes.js` | Beispielabläufe und Durchlauf-Generator |
 | `js/process-view.js` | SVG-Renderer für den Ablaufplan (horizontal ab 900 px, sonst vertikal) |
@@ -24,6 +28,8 @@ Die Formen sind an BPMN angelehnt (Kreis, Kasten, Raute und Bahnen) – bewusst 
 | `js/skills-chart.js` | Balken der Kenntnisse mit Chart.js |
 | `js/timeline.js` | Zeitachse der Stationen mit D3 |
 | `js/contact.js`, `js/validation.js` | Kontaktformular mit `mailto:`-Ausgabe |
+| `js/theme.js`, `js/navigation.js` | Helles und dunkles Design, Markierung der aktuellen Sektion |
+| `js/dom.js`, `js/format.js` | Helfer für DOM-Elemente, Datum und Dauer |
 | `vendor/` | Chart.js und D3, unverändert aus den npm-Paketen |
 | `tests/unit/` | Unit-Tests mit `node --test` |
 
@@ -40,9 +46,9 @@ Werdegang (`index.html`) und interaktiver Überblick (`data/stations.json`) werd
 
 Die Content Security Policy in `index.html` erlaubt nur eigene Quellen (`default-src 'self'`), ein CDN würde blockiert. Für ein Update die Datei aus `dist/` des npm-Pakets ersetzen und die Version hier anpassen.
 
-## Offene Punkte vor Livegang
+## Veröffentlichung
 
-- `og:url`, `og:image` und `canonical` in `index.html` ergänzen, sobald die Domain steht.
+GitHub Pages liefert den Branch `main` direkt aus dem Wurzelverzeichnis aus. Die Datei `.nojekyll` schaltet den Jekyll-Build ab, weil Jekyll den Ordner `vendor/` sonst weglässt. Bei einer anderen Adresse `canonical` und `og:url` in `index.html` sowie `<base>` in `404.html` anpassen.
 
 ## Schriften
 
