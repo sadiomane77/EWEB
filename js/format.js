@@ -3,6 +3,25 @@ const monthFormatter = new Intl.DateTimeFormat('de-CH', {
   year: 'numeric',
 });
 
+const dayFormatter = new Intl.DateTimeFormat('de-CH', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+
+const percentFormatter = new Intl.NumberFormat('de-CH', {
+  style: 'percent',
+  maximumFractionDigits: 0,
+});
+
+export function formatDay(isoDate) {
+  return dayFormatter.format(new Date(isoDate));
+}
+
+export function formatPercent(share) {
+  return percentFormatter.format(share);
+}
+
 export function formatDate(date) {
   const [year, monthNumber] = date.split('-').map(Number);
   if (!monthNumber) return String(year);
