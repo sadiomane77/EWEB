@@ -3,11 +3,11 @@ import { edgesOf } from './processes.js';
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const STEPS = 8;
 const PAGE_WIDTH = 1152; // --page in css/base.css
-const WIDE_BREAKPOINT = 900; // ab hier horizontal, darunter vertikal
+const WIDE_BREAKPOINT = 1100; // ab hier horizontal, darunter reicht der Platz nur vertikal
 
 const SIZES = {
-  wide: { lane: 106, task: [116, 54], gateway: [118, 72], event: 15, font: 14.5 },
-  narrow: { task: [104, 48], gateway: [112, 74], event: 13, font: 13 },
+  wide: { lane: 106, task: [104, 54], gateway: [110, 72], event: 15, font: 14.5 },
+  narrow: { task: [94, 48], gateway: [104, 74], event: 13, font: 13 },
 };
 
 function createSvg(tag, attrs, parent) {
